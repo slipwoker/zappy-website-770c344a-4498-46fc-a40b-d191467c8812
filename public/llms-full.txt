@@ -2,13 +2,13 @@
 
 Malkat HaBalonim (Queen of Balloons) is a festive and colorful gift shop specializing in balloons, flowers, and personalized gifts. The brand carries a royal, celebratory identity with a warm and joyful atmosphere, catering to customers looking for unique and memorable gifts for special occasions. The shop combines the magic of balloons and floral arrangements with the personal touch of customized gifts.
 
-Source: https://-770c344a.zappy5.app
+Source: https://example.com
 
 ---
 
 ## פרחים ובלונים שיכניסו צבע לחיים — מלכת הבלונים
 
-URL: https://-770c344a.zappy5.app
+URL: https://example.com
 Description: חווית קנייה חגיגית בחנות מתנות ובוטיק פרחים מעוצב. בלונים צבעוניים, זרי פרחים משגעים ומתנות אישיות לכל אירוע. בואו להפוך כל רגע לקסום ומיוחד.
 
 פרחים ובלונים שיכניסו צבע לחיים — מלכת הבלונים
@@ -555,7 +555,7 @@ Description: חווית קנייה חגיגית בחנות מתנות ובוטי
 
 ## הפכו כל אירוע לחגיגה בלתי נשכחת — מלכת הבלונים
 
-URL: https://-770c344a.zappy5.app/occasions
+URL: https://example.com/occasions
 Description: מחפשים השראה לאירוע הקרוב? גלו מבחר עוצר נשימה של סידורי פרחים, קשתות בלונים ומארזים מושקעים לימי הולדת, ימי נישואין וכל סיבה למסיבה. התחילו לתכנן את החגיגה המושלמת.
 
 הפכו כל אירוע לחגיגה בלתי נשכחת — מלכת הבלונים
@@ -934,7 +934,7 @@ Description: מחפשים השראה לאירוע הקרוב? גלו מבחר ע
 
 ## מתנה אישית שיוצאת מהלב ישר לידיים — מלכת הבלונים
 
-URL: https://-770c344a.zappy5.app/personal-gifts
+URL: https://example.com/personal-gifts
 Description: הפתיעו את יקיריכם במתנה שאין שנייה לה. אצלנו תמצאו מתנות אישיות מעוצבות באהבה, בלונים עם הקדשה ופרחים מרגשים שהופכים כל מחווה לזיכרון מתוק. לחצו לרעיונות שווים.
 
 מתנה אישית שיוצאת מהלב ישר לידיים — מלכת הבלונים
@@ -1444,7 +1444,7 @@ Description: הפתיעו את יקיריכם במתנה שאין שנייה ל�
 
 ## הסיפור הקסום מאחורי הבלונים והפרחים — מלכת הבלונים
 
-URL: https://-770c344a.zappy5.app/about
+URL: https://example.com/about
 Description: הכירו את העולם הססגוני של מלכת הבלונים – בוטיק פרחים וחנות מתנות עם נשמה מלכותית. אנחנו מביאים שמחה, צבע והמון אהבה לכל לקוח. בואו לשמוע איך הכל התחיל.
 
 הסיפור הקסום מאחורי הבלונים והפרחים — מלכת הבלונים
@@ -1859,7 +1859,7 @@ Description: הכירו את העולם הססגוני של מלכת הבלונ�
 
 ## דברו איתנו ונתפור לכם את המתנה המושלמת — מלכת הבלונים
 
-URL: https://-770c344a.zappy5.app/contact
+URL: https://example.com/contact
 Description: רוצים להזמין זר חלומי או מתנה אישית שתדהים? צרו קשר עוד היום עם צוות מלכת הבלונים. אנחנו כאן כדי להקשיב, לייעץ ולהגשים לכם את כל המשאלות. שלחו הודעה ונתחיל לעבוד.
 
 דברו איתנו ונתפור לכם את המתנה המושלמת — מלכת הבלונים
@@ -2254,7 +2254,7 @@ Description: רוצים להזמין זר חלומי או מתנה אישית ש
 
 ## מוצרים
 
-URL: https://-770c344a.zappy5.app/products
+URL: https://example.com/products
 Description: המוצרים שלנו - מלכת הבלונים
 
 מוצרים - מלכת הבלונים
@@ -2498,7 +2498,7 @@ Description: המוצרים שלנו - מלכת הבלונים
 
 ## עגלת קניות
 
-URL: https://-770c344a.zappy5.app/cart
+URL: https://example.com/cart
 Description: עגלת הקניות שלך
 
 עגלת קניות - מלכת הבלונים
@@ -2718,7 +2718,7 @@ Description: עגלת הקניות שלך
 
 ## תשלום
 
-URL: https://-770c344a.zappy5.app/checkout
+URL: https://example.com/checkout
 Description: תשלום
 
 תשלום - מלכת הבלונים
@@ -3124,7 +3124,7 @@ Description: תשלום
 
 ## התחברות
 
-URL: https://-770c344a.zappy5.app/login
+URL: https://example.com/login
 Description: התחברות לקוחות
 
 התחברות - מלכת הבלונים
@@ -3351,7 +3351,7 @@ Description: התחברות לקוחות
 
 ## החשבון שלי
 
-URL: https://-770c344a.zappy5.app/account
+URL: https://example.com/account
 Description: החשבון שלי
 
 החשבון שלי - מלכת הבלונים
@@ -3733,7 +3733,7 @@ Description: החשבון שלי
 
 ## ההזמנה התקבלה!
 
-URL: https://-770c344a.zappy5.app/order-success
+URL: https://example.com/order-success
 Description: תודה על ההזמנה
 
 ההזמנה התקבלה! - מלכת הבלונים
@@ -3977,7 +3977,7 @@ Description: תודה על ההזמנה
 
 ## מדיניות החזרות
 
-URL: https://-770c344a.zappy5.app/return-policy
+URL: https://example.com/return-policy
 Description: מדיניות החזרת מוצרים - זכויותיכם להחזרה והחלפה בהתאם לחוק
 
 מדיניות החזרות - מלכת הבלונים
@@ -4250,7 +4250,7 @@ Description: מדיניות החזרת מוצרים - זכויותיכם להח�
 
 ## פרטי המוצר
 
-URL: https://-770c344a.zappy5.app/product/:slug
+URL: https://example.com/product/:slug
 Description: פרטי המוצר - מלכת הבלונים
 
 פרטי המוצר - מלכת הבלונים
@@ -4472,7 +4472,7 @@ Description: פרטי המוצר - מלכת הבלונים
 
 ## מוצרים
 
-URL: https://-770c344a.zappy5.app/category/:slug
+URL: https://example.com/category/:slug
 Description: מוצרים - מלכת הבלונים
 
 מוצרים - מלכת הבלונים
@@ -4718,7 +4718,7 @@ Description: מוצרים - מלכת הבלונים
 
 ## מדיניות פרטיות
 
-URL: https://-770c344a.zappy5.app/privacy
+URL: https://example.com/privacy
 Description: מדיניות הפרטיות שלנו - כיצד אנו אוספים, משתמשים ומגנים על המידע שלכם
 
 מדיניות פרטיות
@@ -4982,7 +4982,7 @@ Description: מדיניות הפרטיות שלנו - כיצד אנו אוספי
 
 ## הצהרת נגישות
 
-URL: https://-770c344a.zappy5.app/accessibility
+URL: https://example.com/accessibility
 Description: הצהרת הנגישות שלנו - מחויבותנו לנגישות דיגיטלית
 
 הצהרת נגישות
@@ -5255,7 +5255,7 @@ Description: הצהרת הנגישות שלנו - מחויבותנו לנגיש�
 
 ## תנאי שימוש
 
-URL: https://-770c344a.zappy5.app/terms
+URL: https://example.com/terms
 Description: תנאי השימוש באתר - הזכויות והחובות של המשתמשים
 
 תנאי שימוש
@@ -5547,7 +5547,7 @@ Description: תנאי השימוש באתר - הזכויות והחובות של
 
 ## תודה - מלכת הבלונים
 
-URL: https://-770c344a.zappy5.app/thank-you
+URL: https://example.com/thank-you
 Description: מלכת הבלונים - תודה - מלכת הבלונים
 
 תודה - מלכת הבלונים

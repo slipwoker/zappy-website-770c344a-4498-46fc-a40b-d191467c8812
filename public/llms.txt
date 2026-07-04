@@ -7,73 +7,73 @@
 ## Pages
 
 ### בית
-https://-770c344a.zappy5.app
+https://example.com
 חווית קנייה חגיגית בחנות מתנות ובוטיק פרחים מעוצב. בלונים צבעוניים, זרי פרחים משגעים ומתנות אישיות לכל אירוע. בואו להפוך כל רגע לקסום ומיוחד.
 
 ### אירועים
-https://-770c344a.zappy5.app/occasions
+https://example.com/occasions
 מחפשים השראה לאירוע הקרוב? גלו מבחר עוצר נשימה של סידורי פרחים, קשתות בלונים ומארזים מושקעים לימי הולדת, ימי נישואין וכל סיבה למסיבה. התחילו לתכנן את החגיגה המושלמת.
 
 ### מתנות אישיות
-https://-770c344a.zappy5.app/personal-gifts
+https://example.com/personal-gifts
 הפתיעו את יקיריכם במתנה שאין שנייה לה. אצלנו תמצאו מתנות אישיות מעוצבות באהבה, בלונים עם הקדשה ופרחים מרגשים שהופכים כל מחווה לזיכרון מתוק. לחצו לרעיונות שווים.
 
 ### אודות
-https://-770c344a.zappy5.app/about
+https://example.com/about
 הכירו את העולם הססגוני של מלכת הבלונים – בוטיק פרחים וחנות מתנות עם נשמה מלכותית. אנחנו מביאים שמחה, צבע והמון אהבה לכל לקוח. בואו לשמוע איך הכל התחיל.
 
 ### צור קשר
-https://-770c344a.zappy5.app/contact
+https://example.com/contact
 רוצים להזמין זר חלומי או מתנה אישית שתדהים? צרו קשר עוד היום עם צוות מלכת הבלונים. אנחנו כאן כדי להקשיב, לייעץ ולהגשים לכם את כל המשאלות. שלחו הודעה ונתחיל לעבוד.
 
 ### Products
-https://-770c344a.zappy5.app/products
+https://example.com/products
 המוצרים שלנו - מלכת הבלונים
 
 ### Cart
-https://-770c344a.zappy5.app/cart
+https://example.com/cart
 עגלת הקניות שלך
 
 ### Checkout
-https://-770c344a.zappy5.app/checkout
+https://example.com/checkout
 תשלום
 
 ### Login
-https://-770c344a.zappy5.app/login
+https://example.com/login
 התחברות לקוחות
 
 ### Account
-https://-770c344a.zappy5.app/account
+https://example.com/account
 החשבון שלי
 
 ### Order Success
-https://-770c344a.zappy5.app/order-success
+https://example.com/order-success
 תודה על ההזמנה
 
 ### Product Detail
-https://-770c344a.zappy5.app/product/:slug
+https://example.com/product/:slug
 פרטי המוצר - מלכת הבלונים
 
 ### Category
-https://-770c344a.zappy5.app/category/:slug
+https://example.com/category/:slug
 מוצרים - מלכת הבלונים
 
 ### תודה - מלכת הבלונים
-https://-770c344a.zappy5.app/thank-you
+https://example.com/thank-you
 מלכת הבלונים - תודה - מלכת הבלונים
 
 ## Legal & Policy
 
 ### Privacy Policy
-https://-770c344a.zappy5.app/privacy
+https://example.com/privacy
 Information about how user data is collected, stored, and protected.
 
 ### Terms & Conditions
-https://-770c344a.zappy5.app/terms
+https://example.com/terms
 Legal terms describing service usage, rights, and policies.
 
 ### Accessibility Statement
-https://-770c344a.zappy5.app/accessibility
+https://example.com/accessibility
 Information about WCAG compliance and accessibility features.
 
 ---
@@ -106,8 +106,8 @@ Gift Shop & Floral Boutique
 
 # Machine-readable feeds
 
-- Sitemap (XML): https://-770c344a.zappy5.app/sitemap.xml
-- Robots: https://-770c344a.zappy5.app/robots.txt
-- Flattened page text (for LLMs): https://-770c344a.zappy5.app/llms-full.txt
-- Products (JSON): https://-770c344a.zappy5.app/products.json
-- Products (Google Merchant RSS): https://-770c344a.zappy5.app/product-feed.xml
+- Sitemap (XML): https://example.com/sitemap.xml
+- Robots: https://example.com/robots.txt
+- Flattened page text (for LLMs): https://example.com/llms-full.txt
+- Products (JSON): https://example.com/products.json
+- Products (Google Merchant RSS): https://example.com/product-feed.xml
